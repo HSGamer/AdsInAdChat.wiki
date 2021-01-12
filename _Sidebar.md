@@ -1,4 +1,5 @@
 * [Config](https://github.com/HSGamer/AdsInAdChat/wiki/Config)
+* [Permission](https://github.com/HSGamer/AdsInAdChat/wiki/Permission)
 * [Process Flow](https://github.com/HSGamer/AdsInAdChat/wiki/Process-Flow)
   * [Preprocessor](https://github.com/HSGamer/AdsInAdChat/wiki/Preprocessor)
   * [Trigger](https://github.com/HSGamer/AdsInAdChat/wiki/Trigger)
