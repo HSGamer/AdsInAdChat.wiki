@@ -20,8 +20,9 @@
 * This will wrap the input into a cutt.ly link
 * How to get the `<key>`: [Tutorial](https://thebyteseffect.com/posts/how-to-get-cuttly-api-key/)
 ## Hastebin
-* **Format**: `hastebin`
+* **Format**: `hastebin` or `hastebin: <user agent>`
 * This will wrap the input into a Hastebin link
+* You can add a user agent in case Hastebin blocks the default one because of rate limit
 ## Adfoc.us
 * **Format**: `adfocus: <key>`
 * This will wrap the input into a adfoc.us link
