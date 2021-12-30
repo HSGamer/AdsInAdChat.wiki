@@ -1,4 +1,10 @@
 ```yaml
+# Make the triggers more accurate but the performance may be slightly worse
+deep-trigger: false
+
+# When enabled, the player can still see his chat, but others will see the converted one
+silent-mode: false
+
 # The list of Preprocessor
 preprocessor-list:
 - StripColor
